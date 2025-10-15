@@ -1,0 +1,13 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="40" fill="#020617" />
+  <rect x="80" y="80" width="1040" height="470" rx="32" fill="url(#grad)" />
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B5FFF" />
+      <stop offset="100%" stop-color="#0B8BFF" />
+    </linearGradient>
+  </defs>
+  <text x="120" y="220" font-size="72" font-family="'Inter', sans-serif" fill="white" font-weight="600">Nextrillion Retail Private Limited</text>
+  <text x="120" y="320" font-size="40" font-family="'Inter', sans-serif" fill="white" opacity="0.85">Smart Displays for Smarter Businesses</text>
+  <text x="120" y="400" font-size="28" font-family="'Inter', sans-serif" fill="white" opacity="0.75">Smart TVs • Kiosks • Digital Standees • Video Walls • Interactive Panels</text>
+</svg>

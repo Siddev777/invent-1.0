@@ -1,0 +1,6 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="40" fill="#0B5FFF" fill-opacity="0.1" />
+  <rect x="80" y="100" width="640" height="360" rx="24" fill="#0B5FFF" fill-opacity="0.8" />
+  <rect x="120" y="140" width="560" height="280" rx="16" fill="#0A2A6C" />
+  <text x="50%" y="55%" text-anchor="middle" font-family="'Inter', sans-serif" font-size="42" fill="white">INVENT AURA 55"</text>
+</svg>
