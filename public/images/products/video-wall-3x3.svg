@@ -1,0 +1,13 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="40" fill="#0B5FFF" fill-opacity="0.08" />
+  <g transform="translate(140 120)">
+    <rect x="0" y="0" width="520" height="360" rx="20" fill="#0B5FFF" fill-opacity="0.15" />
+    <g stroke="#0B5FFF" stroke-width="4">
+      <line x1="0" y1="120" x2="520" y2="120" />
+      <line x1="0" y1="240" x2="520" y2="240" />
+      <line x1="173.3" y1="0" x2="173.3" y2="360" />
+      <line x1="346.6" y1="0" x2="346.6" y2="360" />
+    </g>
+  </g>
+  <text x="50%" y="85%" text-anchor="middle" font-family="'Inter', sans-serif" font-size="32" fill="#0B5FFF">3x3 Video Wall</text>
+</svg>

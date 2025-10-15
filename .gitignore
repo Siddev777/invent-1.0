@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.cache
+pnpm-lock.yaml
+.yarn
+.vercel
+.env.local
+.env*
+.playwright
+coverage
+*.log
+.DS_Store
+contentlayer.config.mjs
+.contentlayer
